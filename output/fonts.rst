@@ -142,7 +142,7 @@ ones.  An extension may only apply to a specific font (if it relies
 on the existing characters to make stretchy assemblies, for example),
 but others may be able to apply to any font.
 
-Currently, there are four extensions, and all can be applied to any of
+Currently, there are five extensions, and all can be applied to any of
 the fonts listed above.
 
 +-----------------+---------------------------------+
@@ -156,16 +156,18 @@ the fonts listed above.
 +-----------------+---------------------------------+
 | mathjax-dsfont  | The dsfont double-struck fonts  |
 +-----------------+---------------------------------+
+| mathjax-mhchem  | The mhchem arrows and bonds     |
++-----------------+---------------------------------+
 
-The last three of these are loaded automatically by the
-:ref:`tex-bbm`, :ref:`tex-bboldx`, and :ref:`tex-dsfont` extensions,
-respectively, when they are added to the :data:`load` array in the
-:data:`loader` section of your configuration, or if you use
-``\require`` to load the extension.  They don't actually replace the
-original double-struck characters, but instead, place the new ones in
-a separate *pseudo-variant* used internally by MathJax, so are
-available only through the macros provided by the corresponding TeX
-extension.
+The last four of these are loaded automatically by the
+:ref:`tex-bbm`, :ref:`tex-bboldx`, :ref:`tex-dsfont`, and
+:ref:`tex-mhchem` extensions, respectively, when they are added to the
+:data:`load` array in the :data:`loader` section of your
+configuration, or if you use ``\require`` or the :ref:`tex-autoload`
+extension to load the extension.  They don't actually replace the
+original characters, but instead, place the new ones in a separate
+*pseudo-variant* used internally by MathJax, so are available only
+through the macros provided by the corresponding TeX extension.
 
 For ``mathjax-euler``, configure MathJax to load the given extension
 using the :data:`fontExtensions` array of the :data:`output` block of
