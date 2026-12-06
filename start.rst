@@ -131,10 +131,10 @@ These steps are described in more detail below.
 Downloading and Installing MathJax
 ----------------------------------
 
-The MathJax source code is `hosted on
-GitHub <https://github.com/mathjax/MathJax/>`_.
+The MathJax v2 source code is on the `legacy-v2 branch
+<https://github.com/mathjax/MathJax/tree/legacy-v2>`_.
 To install MathJax on your own server, download
-`the latest distribution <https://github.com/mathjax/MathJax/archive/master.zip>`_,
+`the MathJax 2.7.9 archive <https://github.com/mathjax/MathJax/archive/refs/tags/2.7.9.zip>`_,
 unpack the archive, and place the resulting MathJax folder onto your
 web server at a convenient location where you can include it into your
 web pages.  For example, making ``MathJax`` a top-level directory on
@@ -289,7 +289,7 @@ dollar-sign delimiters.
 
 Here is a complete sample page containing TeX mathematics (also
 available in the `test/sample-tex.html
-<https://github.com/mathjax/MathJax/blob/master/test/sample-tex.html>`_
+<https://github.com/mathjax/MathJax/blob/2.7.9/test/sample-tex.html>`_
 file):
 
 .. code-block:: html
@@ -382,7 +382,7 @@ situations.
 
 Here is a complete sample page containing MathML mathematics (also
 available in the `test/sample-mml.html
-<https://github.com/mathjax/MathJax/blob/master/test/sample-mml.html>`_
+<https://github.com/mathjax/MathJax/blob/2.7.9/test/sample-mml.html>`_
 file):
 
 .. code-block:: html
@@ -475,7 +475,7 @@ surrounding them in "back-ticks", i.e., ```...```.
 
 Here is a complete sample page containing AsciiMath notation (also
 available in the `test/sample-asciimath.html
-<https://github.com/mathjax/MathJax/blob/master/test/sample-asciimath.html>`_
+<https://github.com/mathjax/MathJax/blob/2.7.9/test/sample-asciimath.html>`_
 file):
 
 .. code-block:: html

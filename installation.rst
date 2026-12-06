@@ -29,7 +29,7 @@ The easiest way to get MathJax and keep it up to date is to use the `Git
 
 .. code-block:: sh
 
-    git clone https://github.com/mathjax/MathJax.git MathJax
+    git clone --branch legacy-v2 https://github.com/mathjax/MathJax.git MathJax
 
 to obtain and set up a copy of MathJax.
 
@@ -49,12 +49,9 @@ date or out of date). If MathJax needs updating, use
     cd MathJax
     git pull origin
 
-to update your copy of MathJax to the current release version.  If you
-keep MathJax updated in this way, you will be sure that you have the
-latest bug fixes and new features as they become available.
+to update your copy of MathJax from the ``legacy-v2`` branch.
 
-This gets you the most recently released version of MathJax.  Older
-releases are "tagged" in Git so that you can refer to them by name
+MathJax releases are "tagged" in Git so that you can refer to them by name
 (which is the version number in most cases).  Use
 
 .. code-block:: sh
@@ -174,12 +171,9 @@ check out.  The branch names can be found on the
 Obtaining MathJax via an archive
 ================================
 
-Release versions of MathJax are available in archive files from the
-`MathJax GitHub page <https://github.com/mathjax/mathjax/>`_.  The
-current version is available via the "clone or download" button, or
-you can use the "releases" tab to download an archive for an older version.
+The MathJax v2.7 archive contains the files described in this guide.
 
-**Current Version**:  `MathJax-2.7 <https://github.com/mathjax/MathJax/archive/2.7.7.zip>`_ (33.0MB)
+**MathJax 2.7.9**: `Download the archive <https://github.com/mathjax/MathJax/archive/refs/tags/2.7.9.zip>`_
 
 Consult the :ref:`change log <whats-new-2.7>` for what’s new in version 2.7.
 
