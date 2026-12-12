@@ -151,9 +151,26 @@ Option Descriptions
 .. _output-mathmlSpacing:
 .. describe:: mathmlSpacing: false
 
-   This specifies whether to use TeX spacing or MathML spacing rules
-   when typesetting the math.  When ``true``, MathML spacing rules are
-   used; when ``false``, the TeX rules are used.
+   When ``false`` (the default), MathJax uses TeX spacing rules, which
+   determine the space between adjacent items from their TeX classes.
+   When ``true``, MathJax uses MathML spacing rules.  The space around an
+   ``<mo>`` operator comes from the MathML operator dictionary, based
+   on the operator's prefix, infix, or postfix form.  Explicit
+   ``lspace`` and ``rspace`` attributes can set that space.
+
+   To compare the two settings, render this MathML:
+
+   .. code-block:: html
+
+      <math>
+        <mrow>
+          <mi>x</mi><mo>=</mo><mo>=</mo><mi>y</mi>
+        </mrow>
+      </math>
+
+   With the default TeX spacing, the two relation symbols have no added
+   space between them.  With ``output: { mathmlSpacing: true }``, the
+   MathML spacing adds a gap between the two equals signs.
 
 .. _output-skipAttributes:
 .. describe:: skipAttributes: {}
