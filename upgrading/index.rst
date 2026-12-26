@@ -9,6 +9,7 @@ What's New in MathJax
    :name: whats-new-4
    :maxdepth: 1
 
+   In MathJax v4.1 <whats-new-4.1>
    In MathJax v4.0 <whats-new-4.0>
 
 -----
